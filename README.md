@@ -1,6 +1,6 @@
 # Advent of Code
 
-This repository contains my solutions to the [**Advent of Code**](https://adventofcode.com/) puzzles, organized by year. Solutions are not optimized with respect to any specific metric: they are neither the shortest nor the fastest possible solutions. Instead, they are cleaned-up versions of my initial solutions, or even sometimes a solution inspired by the Reddit Solution Megathreads.
+This repository contains my solutions to the [**Advent of Code**](https://adventofcode.com/) puzzles, organized by year. Solutions are not optimized with respect to any specific metric: they are neither the shortest nor the fastest possible solutions. Instead, they are cleaned-up versions of my initial solutions, or even sometimes a solution inspired by the Reddit Solution Megathreads. No AI has been used in solving any of the daily puzzles.
 
 ## Repository Structure
 
@@ -11,6 +11,7 @@ This repository contains my solutions to the [**Advent of Code**](https://advent
   - **`year2024/`**: Solutions implemented in Rust.
   - **`year2023/`**: Solutions implemented in Rust.
   - **`year2025/`**: Solutions implemented in C++.
+  - **`year2026/`**: Solutions implemented in C++.
 
 ## Running Solutions
 
@@ -18,7 +19,7 @@ Refer to the `README.md` inside each year's directory for specific instructions 
 
 Inputs for each puzzle are not included in this repository, as they are unique to each Advent of Code participant. However, most solutions are general solutions that will work with any valid input that adheres to the given problem's rules. You can retrieve your own inputs from the [**Advent of Code**](https://adventofcode.com/) website.
 
-## Languages Currently Include
+## Languages Currently Included
 
 [![Rust][rust]][rust-url]  
 [![C++][cpp]][cpp-url]
