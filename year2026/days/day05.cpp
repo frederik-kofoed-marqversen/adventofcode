@@ -35,9 +35,10 @@ Button parse_button(const std::string &button)
 {
     std::smatch match;
     // [A]
-    if (std::regex_match(button, std::regex(R"(\[\d\])"))) {
+    if (std::regex_match(button, match, std::regex(R"(\[(\d)\])"))) {
         // Append digit
-        return [button](int value) { return value * 10 + char_to_int(button[1]); };
+        int digit = char_to_int(match[1].str()[0]);
+        return [digit](int value) { return value * 10 + digit; };
     }
     // [*A]
     if (std::regex_match(button, match, std::regex(R"(\[\*(\d)\])"))) {
