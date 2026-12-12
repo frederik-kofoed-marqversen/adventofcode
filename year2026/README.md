@@ -12,7 +12,8 @@ First year after having been using C++ for a while.
 
 ## Highlights
 
-- **Day NN**: Lorem ipsum
+- **Day 06**: Spent much too long on trying to come up with an analytical solution for determining the affine transform in part 2, before simply deciding to do brute force search.
+- **Day 08**: Really happy with how quickly I came up with the solution for part 2. This is quite an elegantly set puzzle. Very enjoyable.
 
 ## Adding a New Solution
 
